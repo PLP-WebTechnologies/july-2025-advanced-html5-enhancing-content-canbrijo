@@ -8,12 +8,12 @@
 <body>
     <header>
         <h1>Parliament of Kenya</h1>
-        <p1>Welcome to the official page of the Parliament of Kenya.</p1>
+        <p>Welcome to the official page of the Parliament of Kenya.</p>
     </header>
     <main>
         <section>
-            <h2>what actually happen in the parliament</h2>
-            <h3>members involved</h3>
+            <h2>What actually happens in the Parliament</h2>
+            <h3>Members involved</h3>
             <ul>
                 <li>President</li>
                 <li>Deputy President</li>
@@ -22,7 +22,7 @@
                 <li>Cabinet Secretaries</li>
                 <li>Clerks</li>
             </ul>
-            <h3>processes of passing a bill</h3>
+            <h3>Processes of passing a bill</h3>
             <ol>
                 <li>First Reading: Introduction of the bill.</li>
                 <li>Second Reading: General debate on the bill.</li>
@@ -32,7 +32,7 @@
                 <li>Presidential Assent: Bill becomes law.</li>
                 <li>Publication: Law is published in the Kenya Gazette.</li>
             </ol>
-            <h3>key functions of the parliament</h3>
+            <h3>Key functions of the Parliament</h3>
             <ul>
                 <li>Legislation: Making and amending laws.</li>
                 <li>Representation: Representing the interests of the public.</li>
@@ -43,7 +43,7 @@
                 <li>International Treaties: Ratifying international agreements.</li>
                 <li>Checks and Balances: Ensuring accountability of the government.</li>
             </ul>
-            <h3>parliamentary terms</h3>
+            <h3>Parliamentary terms</h3>
             <dl>
                 <dt>Bill</dt>
                 <dd>A proposal for new legislation.</dd>
@@ -61,9 +61,10 @@
                 <dd>A geographical area represented by a Member of Parliament.</dd>
             </dl>
         </section>
-        <!-- section: Table -->
+
+        <!-- Section: Table -->
         <section>
-            <h2>Parliamentary schedules</h2>
+            <h2>Parliamentary Schedules</h2>
             <table border="1">
                 <thead>
                     <tr>
@@ -81,86 +82,89 @@
                     <tr>
                         <td>Tuesday</td>
                         <td>Afternoon</td>
-                        <td>Bill discusion</td>
+                        <td>Bill discussion</td>
                     </tr>
                     <tr>
                         <td>Wednesday</td>
                         <td>Evening</td>
-                        <td>Commitee meetings</td>
+                        <td>Committee meetings</td>
                     </tr>
                 </tbody>
             </table>
         </section>
-        <!-- section. media -->
-         <section>
-            <h2>Inside the parliament</h2>
-            <Figure>
-                <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fnairobileo.co.ke%2Fnews%2Farticle%2F4577%2Fjames-orengo-george-khaniri-and-10-other-longest-serving-mps-in-kenya&psig=AOvVaw3UwzWRnVQ2KJKKViZaQz7c&ust=1754430237904000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiX35aKkPKOAxWkBnUBHRLlNS8QjRx6BAgAEBo" alt="Parliament Building" width="600" height="400">
+
+        <!-- Section: Media -->
+        <section>
+            <h2>Inside the Parliament</h2>
+            <figure>
+                <img src="https://www.google.com/imgres?q=inside%20the%20Kenyan%20parliament%20images&imgurl=http%3A%2F%2Fconstitutionnet.org%2Fsites%2Fdefault%2Ffiles%2Fkenya_na_june_2016.jpg&imgrefurl=https%3A%2F%2Fconstitutionnet.org%2Fnews%2Fkenyan-parliament-commence-public-consultations-constitutional-and-electoral-reforms&docid=tOog-egF3ZeggM&tbnid=G8ypLVjsw_Yo-M&vet=12ahUKEwj_xevUj_KOAxVJ8LsIHXxwCwcQM3oECEMQAA..i&w=600&h=320&hcb=2&ved=2ahUKEwj_xevUj_KOAxVJ8LsIHXxwCwcQM3oECEMQAA" alt="Parliament Building" width="600" height="400">
                 <figcaption>Parliament Building in Nairobi, Kenya</figcaption>
-            </Figure>
+            </figure>
+
             <h3>Watch a parliamentary session</h3>
-            <video width="640" height="360" controls>
-                <source src="<iframe width="853" height="480" src="https://youtu.be/mwRJzs8jWKY?si=cBk2z9UAtYfqNn9H" title="DRAMA!! Watch how Babu Owino silenced Kimani Ichungwa in Parliament while defending finance bill🔥🔥" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>" type="video/mp4">
-                Your browser does not support video playback.
-         </section>
+            <iframe width="640" height="360"
+                src="https://www.youtube.com/embed/mwRJzs8jWKY?si=cBk2z9UAtYfqNn9H"
+                title="Parliament Video"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </section>
+
         <!-- Section: Form -->
         <section>
-        <h2>Register for Parliament Tour</h2>
-        <form action="#" method="post">
+            <h2>Register for Parliament Tour</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="Jane Doe" autocomplete="name">
 
-            <fieldset>
-            <legend>Personal Information</legend>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@example.com" autocomplete="email">
 
-            <label for="fullname">Full Name:</label>
-            <input type="text" id="fullname" name="fullname" required placeholder="Jane Doe" autocomplete="name">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </fieldset>
 
-            <label for="email">Email Address:</label>
-            <input type="email" id="email" name="email" required placeholder="example@example.com" autocomplete="email">
+                <fieldset>
+                    <legend>Tour Details</legend>
+                    <label for="visit-date">Preferred Visit Date:</label>
+                    <input type="date" id="visit-date" name="visit-date" required>
 
-            <label for="dob">Date of Birth:</label>
-            <input type="date" id="dob" name="dob" required>
-            </fieldset>
+                    <label for="group-size">Group Size:</label>
+                    <input type="number" id="group-size" name="group-size" required min="1" max="100">
 
-            <fieldset>
-            <legend>Tour Details</legend>
+                    <label for="country">Country of Residence:</label>
+                    <select id="country" name="country" required>
+                        <option value="">--Select--</option>
+                        <option value="Kenya">Kenya</option>
+                        <option value="Uganda">Uganda</option>
+                        <option value="Tanzania">Tanzania</option>
+                    </select>
 
-            <label for="visit-date">Preferred Visit Date:</label>
-            <input type="date" id="visit-date" name="visit-date" required>
+                    <label for="id-number">ID Number:</label>
+                    <input type="text" id="id-number" name="id-number" required pattern="[0-9]{6,10}" placeholder="1234567890">
+                </fieldset>
 
-            <label for="group-size">Group Size:</label>
-            <input type="number" id="group-size" name="group-size" required min="1" max="100">
+                <fieldset>
+                    <legend>Additional Info</legend>
+                    <label for="comments">Any Comments:</label>
+                    <textarea id="comments" name="comments" rows="4" placeholder="Write here..."></textarea>
 
-            <label for="country">Country of Residence:</label>
-            <select id="country" name="country" required>
-                <option value="">--Select--</option>
-                <option value="Kenya">Kenya</option>
-                <option value="Uganda">Uganda</option>
-                <option value="Tanzania">Tanzania</option>
-            </select>
+                    <label for="source">How did you hear about us?</label>
+                    <input type="text" id="source" name="source" value="Government Website" readonly>
 
-            <label for="id-number">ID Number:</label>
-            <input type="text" id="id-number" name="id-number" required pattern="[0-9]{6,10}" placeholder="1234567890">
-            </fieldset>
+                    <label>
+                        <input type="checkbox" name="agree" required>
+                        I agree to the terms and conditions.
+                    </label>
+                </fieldset>
 
-            <fieldset>
-            <legend>Additional Info</legend>
-
-            <label for="comments">Any Comments:</label>
-            <textarea id="comments" name="comments" rows="4" placeholder="Write here..."></textarea>
-
-            <label for="source">How did you hear about us?</label>
-            <input type="text" id="source" name="source" value="Government Website" readonly>
-
-            <label>
-                <input type="checkbox" name="agree" required>
-                I agree to the terms and conditions.
-            </label>
-            </fieldset>
-
-            <button type="submit">Submit</button>
-            <button type="reset">Reset</button>
-        </form>
-        </section>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
     </main>
     <footer>
         <p>&copy; 2025 Parliament of Kenya. All rights reserved.</p>
